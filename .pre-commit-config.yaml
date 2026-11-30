@@ -33,7 +33,7 @@ repos:
     hooks:
       - id: actionlint-docker
   - repo: https://github.com/bridgecrewio/checkov
-    rev: 3.3.15
+    rev: 9514f12d81ebec7a8f6e70ff1ae8c3783220a59f  # frozen: 3.3.15
     hooks:
       - id: checkov_container
         args:
